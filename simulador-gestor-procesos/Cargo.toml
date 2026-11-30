@@ -1,0 +1,23 @@
+[package]
+name = "simulador-gestor-procesos"
+version = "0.1.0"
+edition = "2021"
+description = "Simulador de gestor de procesos para la materia de Sistemas Operativos (UAT)"
+license = "MIT"
+
+[lib]
+name = "simulador_gestor_procesos"
+path = "src/lib.rs"
+
+[[bin]]
+name = "simulador"
+path = "src/main.rs"
+
+[dependencies]
+
+[[bench]]
+name = "scheduler_bench"
+harness = false
+
+# El proyecto es la raíz de su propio workspace (estructura propuesta en la especificación).
+[workspace]
